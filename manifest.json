@@ -1,17 +1,22 @@
 {
- "version": "1.6.0",
- "release_notes": "v1.6：地图流式加载优化——近景完整建模、远景低模走近自动升级，启动更快、占内存更少；打开先检测更新，点一下更新按钮，进度条显示下载进度，校验安装后自动重启。",
- "update_url": "https://github.com/xaioguo-lin/RUN-updates/releases/tag/v1.6",
+ "version": "1.7.0",
+ "release_notes": "v1.7：新增 Android 版（横屏、触屏摇杆/技能键、图标）；更新多源加速——CDN/镜像/GitHub 竞速选最快，慢了自动换源断点续传，进度条显示速度与当前源。打开先检测更新，点一下更新即可。",
+ "update_url": "https://github.com/xaioguo-lin/RUN-updates/releases/tag/v1.7",
  "requires_full": false,
  "features": [
   {
    "id": "gameplay",
    "name": "玩法功能包",
-   "version": "1.6.0",
+   "version": "1.7.0",
    "description": "热更新功能包，重启生效",
-   "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.6/gameplay-1.6.0.pck",
-   "size": 12865504,
-   "sha256": "b81ed91cba9a09b2614c0c888328120078ebd6edd1d1d207031e8c6188b0d00c"
+   "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/gameplay-1.7.0.pck",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/xaioguo-lin/RUN-updates@main/packs/gameplay-1.7.0.pck",
+    "https://cdn.statically.io/gh/xaioguo-lin/RUN-updates/main/packs/gameplay-1.7.0.pck",
+    "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/gameplay-1.7.0.pck"
+   ],
+   "size": 12879584,
+   "sha256": "2212d93084bc94b8cd8f9d1c3356b8d18b380eef21ef1984e0785d7857476ab1"
   }
  ],
  "files": [],
@@ -21,18 +26,41 @@
    "name": "示例新校区",
    "version": "1.0.0",
    "description": "示例新地图包：出生点/猎人柜/巡逻点/贩卖机点随包配置，下载后在地图列表选择",
-   "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.6/map-example-campus-1.0.0.pck",
+   "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/map-example-campus-1.0.0.pck",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/xaioguo-lin/RUN-updates@main/packs/map-example-campus-1.0.0.pck",
+    "https://cdn.statically.io/gh/xaioguo-lin/RUN-updates/main/packs/map-example-campus-1.0.0.pck",
+    "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/map-example-campus-1.0.0.pck"
+   ],
    "size": 64832,
    "sha256": "d5b60d824e45f55eee8957443b7a7589337b5f648834b2c5f64ad2fe8870af7d",
    "glb_path": "res://maps/example-campus/campus.glb"
   }
  ],
  "full_package": {
-  "name": "RUN! 完整包",
-  "version": "1.6.0",
+  "name": "RUN! Windows 完整包",
+  "version": "1.7.0",
   "description": "整包替换更新，自动重启",
-  "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.6/RUN-Windows.zip",
-  "size": 63720398,
-  "sha256": "0376645f58ba50ea79f14b21f373b53e06c6b43f3c40613e61dd52ce94dec12d"
+  "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/RUN-Windows.zip",
+  "urls": [
+   "https://gh-proxy.com/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/RUN-Windows.zip",
+   "https://ghproxy.net/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/RUN-Windows.zip",
+   "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/RUN-Windows.zip"
+  ],
+  "size": 63734453,
+  "sha256": "6cd81010d7b11f93373e09d5438bce605fbd3319ca4c57268e8fa616810dcc08"
+ },
+ "android_package": {
+  "name": "RUN! Android 安装包",
+  "version": "1.7.0",
+  "description": "下载后点安装（允许未知来源）",
+  "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/RUN.apk",
+  "urls": [
+   "https://gh-proxy.com/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/RUN.apk",
+   "https://ghproxy.net/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/RUN.apk",
+   "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.7/RUN.apk"
+  ],
+  "size": 57052646,
+  "sha256": "92bb1ac5e4f33d883dc296c130e7a38ecfa7aea262a76e785cd1fa05350114a5"
  }
 }
