@@ -1,22 +1,22 @@
 {
- "version": "1.8.0",
- "release_notes": "v1.8 CG风大改：PBR程序纹理（草地/道路/水面/玻璃/墙面/屋顶）、金色阳光+阴影+辉光+云朵、420棵树/路灯/长椅/花丛植被密度、Jarvis麻花辫皮肤（开始界面可选+大厅样板展示）、人物贴地根治（地面高度网格+射线精修，全员鞋底贴地）。",
- "update_url": "https://github.com/xaioguo-lin/RUN-updates/releases/tag/v1.8",
+ "version": "1.9.0",
+ "release_notes": "v1.9 操作按钮自定义：设置里进布局编辑，摇杆/加速/道具/互动/跳跃/购买/设置等任意按钮拖到任意位置，保存持久可恢复默认，大小透明度保留；手机版删除键盘键位绑定与电脑操作文案，只留触屏。",
+ "update_url": "https://github.com/xaioguo-lin/RUN-updates/releases/tag/v1.9",
  "requires_full": false,
  "features": [
   {
    "id": "gameplay",
    "name": "玩法功能包",
-   "version": "1.8.0",
+   "version": "1.9.0",
    "description": "热更新功能包，重启生效",
-   "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/gameplay-1.8.0.pck",
+   "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/gameplay-1.9.0.pck",
    "urls": [
-    "https://cdn.jsdelivr.net/gh/xaioguo-lin/RUN-updates@main/packs/gameplay-1.8.0.pck",
-    "https://cdn.statically.io/gh/xaioguo-lin/RUN-updates/main/packs/gameplay-1.8.0.pck",
-    "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/gameplay-1.8.0.pck"
+    "https://cdn.jsdelivr.net/gh/xaioguo-lin/RUN-updates@main/packs/gameplay-1.9.0.pck",
+    "https://cdn.statically.io/gh/xaioguo-lin/RUN-updates/main/packs/gameplay-1.9.0.pck",
+    "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/gameplay-1.9.0.pck"
    ],
-   "size": 16193040,
-   "sha256": "545d4b1e083c59de8216d00838b803750d1e9013d83ec4cc16cf892e6f73d3a9"
+   "size": 16199904,
+   "sha256": "d32781cabcf0107d37c9c97d5d4168d638eed0e30252ee7e4645e9890e0dd81a"
   }
  ],
  "files": [],
@@ -26,11 +26,11 @@
    "name": "示例新校区",
    "version": "1.0.0",
    "description": "示例新地图包：出生点/猎人柜/巡逻点/贩卖机点随包配置，下载后在地图列表选择",
-   "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/map-example-campus-1.0.0.pck",
+   "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/map-example-campus-1.0.0.pck",
    "urls": [
     "https://cdn.jsdelivr.net/gh/xaioguo-lin/RUN-updates@main/packs/map-example-campus-1.0.0.pck",
     "https://cdn.statically.io/gh/xaioguo-lin/RUN-updates/main/packs/map-example-campus-1.0.0.pck",
-    "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/map-example-campus-1.0.0.pck"
+    "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/map-example-campus-1.0.0.pck"
    ],
    "size": 64832,
    "sha256": "d5b60d824e45f55eee8957443b7a7589337b5f648834b2c5f64ad2fe8870af7d",
@@ -39,28 +39,28 @@
  ],
  "full_package": {
   "name": "RUN! Windows 完整包",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "整包替换更新，自动重启",
-  "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/RUN-Windows.zip",
+  "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/RUN-Windows.zip",
   "urls": [
-   "https://gh-proxy.com/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/RUN-Windows.zip",
-   "https://ghproxy.net/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/RUN-Windows.zip",
-   "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/RUN-Windows.zip"
+   "https://gh-proxy.com/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/RUN-Windows.zip",
+   "https://ghproxy.net/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/RUN-Windows.zip",
+   "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/RUN-Windows.zip"
   ],
-  "size": 65157904,
-  "sha256": "803d4e579da2a209a06fa33c0e49d270ae9de7470c09bc452fe8e236076dd274"
+  "size": 65164038,
+  "sha256": "4b8918021477985e611ae40076816e8393f9454d4e8b1e475cbe29c276a7cbc8"
  },
  "android_package": {
   "name": "RUN! Android 安装包",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "下载后点安装（允许未知来源）",
-  "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/RUN.apk",
+  "url": "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/RUN.apk",
   "urls": [
-   "https://gh-proxy.com/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/RUN.apk",
-   "https://ghproxy.net/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/RUN.apk",
-   "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.8/RUN.apk"
+   "https://gh-proxy.com/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/RUN.apk",
+   "https://ghproxy.net/https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/RUN.apk",
+   "https://github.com/xaioguo-lin/RUN-updates/releases/download/v1.9/RUN.apk"
   ],
-  "size": 58469999,
-  "sha256": "6cbf104b5e416ebf616240333418f124e708bd22bb69655993b9fbeddd9e5c85"
+  "size": 58478191,
+  "sha256": "1532847b1b33b301eb610925e55fa6fc0f1c5c21d85699be19cf4f9e4042f6dd"
  }
 }
